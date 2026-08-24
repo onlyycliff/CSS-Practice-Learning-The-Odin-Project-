@@ -22,3 +22,11 @@ The properties you need to add to each element are:
 - Does the `div` element have CSS added via the external method?
 - Does the `p` element have CSS added via the internal method?
 - Does the `button` element have CSS added via the inline method?
+
+## Completion Notes
+
+Completed all three methods — external, internal, and inline. ~10 minutes total.
+
+- Linked the external CSS file manually since this exercise didn't provide one.
+- Had prior experience with external CSS only; had to look up correct syntax for internal (`<style>` in `<head>`) and inline (`style=""` attribute) before using them.
+- Had to double check `align-content` vs. `text-align` — went with `text-align: center` since it's the correct property for centering inline/text content within a block element; `align-content` is for flex/grid containers.
