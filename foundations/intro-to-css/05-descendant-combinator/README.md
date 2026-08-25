@@ -16,3 +16,10 @@ The properties you need to add are:
 ### Self Check
 - Do the elements that contain the text "This should be styled" have the correct styles applied?
 - Do the elements that contain the text "This should be unstyled" have no styles applied?
+
+## Completion Notes
+
+Completed using a descendant combinator with a class selector: `div .text`, targeting elements with the `text` class that are nested anywhere inside a `div`, regardless of nesting depth.
+
+- Chose a class selector over the more literal `div p` type selector since the exercise allows either — worth remembering both are valid here, since `div p` maps more directly to how the requirement is worded ("p elements that are descendants of div").
+- Key concept: the space between selectors means *descendant*, not *direct child* — applies no matter how deeply nested the element is inside the div, not just one level down.
