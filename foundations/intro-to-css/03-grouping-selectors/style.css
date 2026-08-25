@@ -1,1 +1,13 @@
-/* Add CSS Styling */
+* {
+    font-size: 28px;
+    font-family: "Helvetica", "Times New Roman", sans-serif;
+}
+
+.parent {
+    background-color: black;
+    color: white;
+}
+
+.student {
+    background-color: yellow;
+}
