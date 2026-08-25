@@ -16,3 +16,10 @@ Issues with the cascade can be the bane of their existence for many when it come
 
 - Did you make sure to not edit the HTML file?
 - If you added selectors to the CSS, do they target a valid HTML element?
+
+## Completion Notes
+
+Fixed two cascade issues without touching the HTML or any property values — only selectors and rule structure.
+
+- **`small-para`**: as a plain class selector, it tied with the later `.para` block at equal specificity (0,1,0), so `.para`'s `font-size: 22px` was winning by source order and silently overriding the intended 14px. Changed the selector to `p.small-para`, bumping specificity to (0,1,1) so it wins on specificity itself rather than depending on which block happens to come later in the file.
+- **`confirm-button`**: removed an unnecessary div-ancestor grouping and switched the selector from a class to the element's existing `id`, using ID-level specificity to guarantee the green background and bold white text beat the conflicting `.button` rule regardless of order.
