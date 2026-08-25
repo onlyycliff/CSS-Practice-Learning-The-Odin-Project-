@@ -19,3 +19,11 @@ The properties you need to add to each element are:
 - Did you properly chain class selectors for each rule?
 - Does the `proportioned` image retain its original square proportions?
 - Does the `distorted` image end up looking squished and, well, distorted?
+
+## Completion Notes
+
+Completed both rules using chained class selectors (`.avatar.proportioned`, `.avatar.distorted` — no space between class names, meaning "element with both classes").
+
+- Left `proportioned` with only a hardcoded width; no height set, so the browser scales it automatically and keeps its original square aspect ratio.
+- Gave `distorted` a hardcoded width and a height set to exactly double, producing the squished look intentionally.
+- This one felt almost too simple at first — turned out that's just what chaining selectors actually is once the concept clicks: the hard part is understanding "no space = must have both classes" vs. a descendant selector, not the syntax itself. Once that distinction was clear, applying it took seconds.
