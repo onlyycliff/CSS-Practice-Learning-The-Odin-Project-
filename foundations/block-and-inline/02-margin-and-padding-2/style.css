@@ -6,15 +6,38 @@ body {
 .card {
   width: 400px;
   background: white;
-  margin: 16px auto;
+  margin: auto;
+  padding: 10px;
+}
+
+.title {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+
+.content {
+  margin-bottom: 10px;
+  padding: 15px
+}
+
+.button-container {
+  padding: 1px;
+  text-align: center;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  font-size: 16px;
 }
 
 button {
   background: white;
+  display: block;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 10px 25px;
 }
+
